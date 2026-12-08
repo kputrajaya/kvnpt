@@ -49,6 +49,7 @@ export const GAMES: Game[] = [
   { name: 'Codenames', url: 'https://codenames.game/room/create', players: '4–8', emoji: '🕵️' },
   { name: 'Decrypto', url: 'https://whoawhoa.github.io/decrypto/', players: '4–8', emoji: '🔐' },
   { name: 'Draw Battle', url: 'https://drawbattle.io/', players: '4–16', emoji: '✏️' },
+  { name: 'Fiasco', url: 'https://fiasco.kvn.pt/', players: '3–5', emoji: '🖐️' },
   { name: 'For the Queen', url: 'https://www.forthedrama.com/', players: '2–6', emoji: '👸' },
   { name: 'Gartic', url: 'https://gartic.io/', players: '3–16', emoji: '🖌️' },
   { name: 'Gartic Phone', url: 'https://garticphone.com/', players: '4–16', emoji: '📞' },
