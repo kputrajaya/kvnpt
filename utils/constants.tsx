@@ -46,7 +46,7 @@ export const SONG_ALBUMS: SongAlbum[] = songAlbums;
 
 export const GAMES_DESCRIPTION = 'Board game adaptations and tools to play online with friends.';
 export const GAMES: Game[] = [
-  { name: 'Codenames', url: 'https://codenames.game/room/create', players: '4–8', emoji: '🕵️' },
+  { name: 'Codenames', url: 'https://codenames.game/', players: '4–8', emoji: '🕵️' },
   { name: 'Decrypto', url: 'https://whoawhoa.github.io/decrypto/', players: '4–8', emoji: '🔐' },
   { name: 'Draw Battle', url: 'https://drawbattle.io/', players: '4–16', emoji: '✏️' },
   { name: 'Fiasco', url: 'https://fiasco.kvn.pt/', players: '3–5', emoji: '🖐️' },
