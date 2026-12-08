@@ -17,6 +17,10 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://kvn.pt/games</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://kvn.pt/photos</loc>
     <priority>0.6</priority>
   </url>
@@ -27,5 +31,65 @@
   <url>
     <loc>https://kvn.pt/links</loc>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://kvn.pt/photos/2026-bali</loc>
+    <lastmod>2026-02-14T00:00:00.000Z</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://kvn.pt/photos/2025-wonosobo</loc>
+    <lastmod>2025-05-10T00:00:00.000Z</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://kvn.pt/photos/2024-singapore</loc>
+    <lastmod>2024-03-27T00:00:00.000Z</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://kvn.pt/photos/2023-thailand</loc>
+    <lastmod>2023-11-01T00:00:00.000Z</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://kvn.pt/photos/2023-jakarta-car-free-day</loc>
+    <lastmod>2023-06-11T00:00:00.000Z</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://kvn.pt/photos/2023-jakarta-pik</loc>
+    <lastmod>2023-01-23T00:00:00.000Z</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://kvn.pt/photos/2022-yogyakarta</loc>
+    <lastmod>2022-12-17T00:00:00.000Z</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://kvn.pt/photos/2022-bogor</loc>
+    <lastmod>2022-02-02T00:00:00.000Z</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://kvn.pt/photos/2021-yogyakarta</loc>
+    <lastmod>2021-09-28T00:00:00.000Z</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://kvn.pt/photos/2020-tangerang-the-breeze</loc>
+    <lastmod>2020-10-17T00:00:00.000Z</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://kvn.pt/photos/2020-tangerang-intermoda</loc>
+    <lastmod>2020-10-04T00:00:00.000Z</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://kvn.pt/photos/2019-singapore</loc>
+    <lastmod>2019-11-01T00:00:00.000Z</lastmod>
+    <priority>0.5</priority>
   </url>
 </urlset>

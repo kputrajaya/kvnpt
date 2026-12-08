@@ -11,6 +11,7 @@ const STATIC_PAGES = [
   { path: '/blog/pages/1', priority: '0.8' },
   { path: '/resume', priority: '0.8' },
   { path: '/projects', priority: '0.8' },
+  { path: '/games', priority: '0.8' },
   { path: '/photos', priority: '0.6' },
   { path: '/songs', priority: '0.6' },
   { path: '/links', priority: '0.3' },
