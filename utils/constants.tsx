@@ -57,10 +57,10 @@ export const GAMES: Game[] = [
   { name: 'Ito', url: 'https://bg.kvn.pt/prompts/?g=ito', players: '2–8', emoji: '💯' },
   { name: 'Just One', url: 'https://bg.kvn.pt/prompts/?g=just_one', players: '3–7', emoji: '1️⃣' },
   { name: 'Quiplash', url: 'https://www.qwiqwit.com', players: '3–30', emoji: '💬' },
-  { name: 'Secret Hitler', url: 'https://secret-hitler.online/', players: '5–10', emoji: '🎩' },
+  { name: 'Secret Hitler', url: 'https://secret-hitler.online/', players: '5–10', emoji: '🙋‍♂️' },
   { name: 'Snake Oil', url: 'https://quackstanley.net/', players: '3–10', emoji: '🐍' },
   { name: 'The Resistance: Avalon', url: 'https://avalon.fun/', players: '5–10', emoji: '🛡️' },
-  { name: 'Two Rooms and a Boom', url: 'https://www.roomroomboom.com/', players: '6–30', emoji: '💣' },
-  { name: 'Wavelength', url: 'https://longwave.web.app/', players: '4–12', emoji: '🌊' },
+  { name: 'Two Rooms and a Boom', url: 'https://www.roomroomboom.com/', players: '6–30', emoji: '🧨' },
+  { name: 'Wavelength', url: 'https://longwave.web.app/', players: '4–12', emoji: '📡' },
   { name: 'Werewords', url: 'https://words.aroma1997.org/', players: '4–10', emoji: '🐺' },
 ];
