@@ -44,7 +44,7 @@ export const SVG_SONG_SIZE = 10;
 export const PHOTO_ALBUMS: PhotoAlbum[] = photoAlbums;
 export const SONG_ALBUMS: SongAlbum[] = songAlbums;
 
-export const GAMES_DESCRIPTION = 'Board game adaptations and tools to play online with friends.';
+export const GAMES_DESCRIPTION = 'Board game adaptations and party games to play with friends.';
 export const GAMES: Game[] = [
   { name: 'Codenames', url: 'https://codenames.game/', players: '4–8', emoji: '🕵️' },
   { name: 'Decrypto', url: 'https://whoawhoa.github.io/decrypto/', players: '4–8', emoji: '🔐' },
