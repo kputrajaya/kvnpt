@@ -59,7 +59,7 @@ export const GAMES: Game[] = [
   { name: 'Secret Hitler', url: 'https://secret-hitler.online/', players: '5–10', emoji: '🎩' },
   { name: 'Snake Oil', url: 'https://quackstanley.net/', players: '3–10', emoji: '🐍' },
   { name: 'The Resistance: Avalon', url: 'https://avalon.fun/', players: '5–10', emoji: '🛡️' },
-  { name: 'Two Rooms and a Boom', url: 'https://john.fun/tworooms', players: '6–30', emoji: '💣' },
+  { name: 'Two Rooms and a Boom', url: 'https://www.roomroomboom.com/', players: '6–30', emoji: '💣' },
   { name: 'Wavelength', url: 'https://longwave.web.app/', players: '4–12', emoji: '🌊' },
   { name: 'Werewords', url: 'https://words.aroma1997.org/', players: '4–10', emoji: '🗣️' },
 ];
