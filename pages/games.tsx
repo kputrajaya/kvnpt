@@ -18,7 +18,7 @@ export default function Games() {
       <div className="flex flex-col gap-2">
         {GAMES.map((game) => (
           <a
-            className="kvn-card kvn-card-small group flex items-center gap-3"
+            className="kvn-card kvn-card-small flex items-center gap-3"
             href={game.url}
             target="_blank"
             rel="noreferrer"
@@ -29,9 +29,6 @@ export default function Games() {
             </span>
             <span className="min-w-0 truncate font-semibold">{game.name}</span>
             <span className="text-scheme-third ml-auto shrink-0 text-xs">{game.players}</span>
-            <span className="text-scheme-third shrink-0 text-xs transition-transform group-hover:translate-x-0.5">
-              &rarr;
-            </span>
           </a>
         ))}
       </div>
