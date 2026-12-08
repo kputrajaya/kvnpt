@@ -1,4 +1,4 @@
-import { PhotoAlbum, SongAlbum } from './types';
+import { Game, PhotoAlbum, SongAlbum } from './types';
 import photoAlbums from '../data/photo-albums.json';
 import songAlbums from '../data/song-albums.json';
 
@@ -43,3 +43,22 @@ export const SVG_SONG_SIZE = 10;
 
 export const PHOTO_ALBUMS: PhotoAlbum[] = photoAlbums;
 export const SONG_ALBUMS: SongAlbum[] = songAlbums;
+
+export const GAMES_DESCRIPTION = 'Board game adaptations and tools to play online with friends.';
+export const GAMES: Game[] = [
+  { name: 'Codenames', url: 'https://codenames.game/room/create', players: '4–8', emoji: '🕵️' },
+  { name: 'Coup', url: 'https://www.chickenkoup.com/', players: '2–6', emoji: '🎭' },
+  { name: 'Decrypto', url: 'https://whoawhoa.github.io/decrypto/', players: '4–8', emoji: '🔐' },
+  { name: 'Dixit', url: 'https://play-tixid.online/', players: '3–8', emoji: '🖼️' },
+  { name: 'Draw Battle', url: 'https://drawbattle.io/', players: '4–16', emoji: '✏️' },
+  { name: 'For the Queen', url: 'https://www.forthedrama.com/', players: '2–6', emoji: '👸' },
+  { name: 'Gartic', url: 'https://gartic.io/', players: '3–16', emoji: '🖌️' },
+  { name: 'Gartic Phone', url: 'https://garticphone.com/', players: '4–16', emoji: '📞' },
+  { name: 'One Night Ultimate Werewolf', url: 'https://netgames.io/games/onu-werewolf/', players: '3–10', emoji: '🐺' },
+  { name: 'Quiplash', url: 'https://www.qwiqwit.com', players: '3–30', emoji: '💬' },
+  { name: 'Secret Hitler', url: 'https://secret-hitler.online/', players: '5–10', emoji: '🎩' },
+  { name: 'Snake Oil', url: 'https://quackstanley.net/', players: '3–10', emoji: '🐍' },
+  { name: 'The Resistance: Avalon', url: 'https://avalon.fun/', players: '5–10', emoji: '🛡️' },
+  { name: 'Wavelength', url: 'https://longwave.web.app/', players: '4–12', emoji: '🌊' },
+  { name: 'Werewords', url: 'https://words.aroma1997.org/', players: '4–10', emoji: '🗣️' },
+];

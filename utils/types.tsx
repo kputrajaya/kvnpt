@@ -1,3 +1,10 @@
+export type Game = {
+  name: string;
+  url: string;
+  players: string;
+  emoji: string;
+};
+
 export type PhotoAlbum = {
   name: string;
   slug: string;
