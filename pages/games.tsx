@@ -24,7 +24,7 @@ export default function Games() {
             rel="noreferrer"
             key={game.url}
           >
-            <span aria-hidden="true" className="w-6 shrink-0 text-center text-xl leading-none">
+            <span aria-hidden="true" className="mr-2 w-6 shrink-0 text-center text-xl leading-none">
               {game.emoji}
             </span>
             <span className="min-w-0 truncate font-semibold">{game.name}</span>
