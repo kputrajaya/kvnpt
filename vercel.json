@@ -67,7 +67,7 @@
     },
     {
       "source": "/(lc|leetcode)",
-      "destination": "https://leetcode.com/kputrajaya/",
+      "destination": "https://leetcode.com/u/kputrajaya/",
       "permanent": false
     },
     {
