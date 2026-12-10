@@ -2,7 +2,7 @@
   "redirects": [
     {
       "source": "/(bc|bandcamp)",
-      "destination": "https://kputrajaya.bandcamp.com/releases",
+      "destination": "https://kputrajaya.bandcamp.com",
       "permanent": false
     },
     {
@@ -16,8 +16,8 @@
       "permanent": false
     },
     {
-      "source": "/(ca|calendly)",
-      "destination": "https://calendly.com/kputrajaya/quick",
+      "source": "/(ca|calendar)",
+      "destination": "https://calendar.app.google/9msJwwK8EsDZzJSj7",
       "permanent": false
     },
     {
@@ -27,7 +27,7 @@
     },
     {
       "source": "/(ds|discordserver)",
-      "destination": "https://discord.gg/t3cDvCy9Bp",
+      "destination": "https://discord.com/invite/Sq9ecYG6fZ",
       "permanent": false
     },
     {
@@ -96,18 +96,13 @@
       "permanent": false
     },
     {
-      "source": "/(sd|serializd)",
-      "destination": "https://www.serializd.com/user/kputrajaya",
-      "permanent": false
-    },
-    {
       "source": "/(so|stackoverflow)",
       "destination": "https://stackoverflow.com/users/3035105/kevin-putrajaya",
       "permanent": false
     },
     {
-      "source": "/(sp|spotify)",
-      "destination": "https://open.spotify.com/user/21qf3gujlq6pmr55bmvehhxpa",
+      "source": "/(sr|serializd)",
+      "destination": "https://www.serializd.com/user/kputrajaya",
       "permanent": false
     },
     {
@@ -126,7 +121,7 @@
     },
     {
       "source": "/(tw|twitter)",
-      "destination": "https://twitter.com/kputrajaya",
+      "destination": "https://x.com/kputrajaya",
       "permanent": false
     },
     {
@@ -154,10 +149,22 @@
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        }
       ]
     }
   ]
