@@ -1,6 +1,6 @@
 import { STORYBLOK_TOKEN } from './constants';
 
-const STORYBLOK_TIMEOUT_MS = 10000;
+const STORYBLOK_TIMEOUT_MS = 30000;
 
 const _get = (path, param = '') => {
   const timestamp = Date.now();
