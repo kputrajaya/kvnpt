@@ -3,17 +3,14 @@ import useDarkMode from '@fisch0920/use-dark-mode';
 
 import { IMAGEKIT_ENDPOINT } from './constants';
 
-const subscribe = () => () => {};
-const getClientSnapshot = () => true;
-const getServerSnapshot = () => false;
-
 export const useDark = () => {
   const darkMode = useDarkMode(true, {
     classNameDark: 'dark',
     classNameLight: 'light',
     element: typeof window !== 'undefined' ? document.documentElement : null,
   });
-  const mounted = useSyncExternalStore(subscribe, getClientSnapshot, getServerSnapshot);
+  // mounted is false during SSR/hydration and true on the client
+  const mounted = useSyncExternalStore(() => () => {}, () => true, () => false);
 
   return { ...darkMode, mounted };
 };
