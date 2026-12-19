@@ -32,3 +32,9 @@ No test framework configured.
 **SVGs:** Converted to React components via SVGR (Turbopack rule in `next.config.js`)
 
 **TypeScript:** Strict mode disabled; target ES2020, `isolatedModules: true`
+
+## Indexing and rendering decisions
+
+- Search indexing is homepage-only. `public/robots.txt` allows only `/` and disallows the rest; `public/sitemap.xml` lists only `https://kvn.pt/`. Do not add `/games` or other pages to either.
+- Keep theme-dependent UI behind `useDark().mounted`: the flag is false during SSR/hydration and true on the client (`useSyncExternalStore` snapshot). `use-dark-mode` can resolve light from storage/OS on the client while SSR defaults dark, so unmounted theme UI causes a hydration mismatch.
+- Home contact icons are static (`Email`, `GitHub`, `LinkedIn`); do not add dynamic CMS fallback handling for them.
