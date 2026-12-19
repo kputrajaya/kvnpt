@@ -5,7 +5,8 @@ import PhotoAlbumImages from './photo_album_images';
 import PostSubtitle from './post_subtitle';
 
 export default function BlockPhotoAlbumLink({ block }) {
-  const album = PHOTO_ALBUMS.find((album) => album.slug === block.slug);
+  const album = PHOTO_ALBUMS.find((album) => album.slug === block?.slug);
+  if (!album) return null;
 
   return (
     <div className="kvn-card">

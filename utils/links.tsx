@@ -1,7 +1,7 @@
 import { getLinkPreview as getLinkPreviewInner } from 'link-preview-js';
 
 const getYoutubePreview = async (url) => {
-  const match = url.match(/^(?:https?:\/\/)?(?:www\.|m\.)?(?:youtube\.com\/watch\?(?:.*&)?v=|youtu\.be\/)([\w-]{11})/);
+  const match = /^(?:https?:\/\/)?(?:www\.|m\.)?(?:youtube\.com\/watch\?(?:.*&)?v=|youtu\.be\/)([\w-]{11})/.exec(url);
   if (!match) return null;
 
   const id = match[1];
@@ -25,11 +25,13 @@ const getYoutubePreview = async (url) => {
 };
 
 export const getLinkPreview = async (url) => {
-  const youtube = await getYoutubePreview(url);
+  const target = typeof url === 'string' ? url.trim() : '';
+  if (!target) return null;
+  const youtube = await getYoutubePreview(target);
   if (youtube) return youtube;
 
   try {
-    const preview = await getLinkPreviewInner(url);
+    const preview = await getLinkPreviewInner(target);
     const result = {
       url: preview.url || null,
       title: null,

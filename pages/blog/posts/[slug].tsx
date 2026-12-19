@@ -79,11 +79,14 @@ export async function getStaticProps({ params }) {
   if (!resPost?.story) return { notFound: true };
 
   // Generate link preview
-  const blocks = resPost.story.content.body;
+  const blocks = resPost.story.content.body || [];
   await Promise.all(
-    blocks.map(async (block, index) => {
-      if (block.component === 'link') {
-        blocks[index].link.preview = await getLinkPreview(block.link.url);
+    blocks.map(async (block) => {
+      if (block.component !== 'link' || !block.link) return;
+      try {
+        block.link.preview = await getLinkPreview(block.link.url);
+      } catch {
+        block.link.preview = null;
       }
     })
   );

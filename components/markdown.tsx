@@ -29,7 +29,7 @@ export default function Markdown({ text }) {
             const highlighterProps = {
               PreTag: 'div',
               language: matchLang ? matchLang[1] : null,
-              style: darkMode.value ? tomorrow : coldarkCold,
+              style: darkMode.mounted && darkMode.value ? tomorrow : coldarkCold,
               ...props,
             };
             return highlighterProps.language ? (
