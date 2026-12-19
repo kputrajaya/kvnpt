@@ -28,7 +28,7 @@ function MyApp({ Component, pageProps }) {
       </Head>
 
       <div className="container relative mx-auto max-w-3xl p-8">
-        {darkMode && (
+        {darkMode.mounted && (
           <button
             className="bg-scheme absolute top-8 right-8 cursor-pointer rounded-full p-2 leading-0! print:hidden"
             type="button"

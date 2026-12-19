@@ -14,6 +14,7 @@ export default function Home({ photo, introduction, contacts }) {
     GitHub: SvgGitHub,
     LinkedIn: SvgLinkedIn,
   };
+  const safeContacts = Array.isArray(contacts) ? contacts : [];
 
   return (
     <>
@@ -35,24 +36,34 @@ export default function Home({ photo, introduction, contacts }) {
               <Markdown text={introduction} />
             </div>
             <div style={{ height: INTRO_CONTACT_SIZE }}>
-              {contacts.map((contact) => (
-                <a
-                  className="mr-4 inline-block"
-                  href={contact.link.url}
-                  target="_blank"
-                  rel="noreferrer"
-                  key={contact.link.url}
-                >
-                  <Image
-                    className="text-scheme-primary"
-                    src={contactSvgMap[contact.caption]}
-                    width={INTRO_CONTACT_SIZE}
-                    height={INTRO_CONTACT_SIZE}
-                    alt={contact.caption}
-                    title={contact.caption}
-                  />
-                </a>
-              ))}
+              {safeContacts.map((contact) => {
+                const caption = contact?.caption;
+                const icon = contactSvgMap[caption];
+                const url = contact?.link?.url;
+                if (!url) return null;
+                return (
+                  <a
+                    className="mr-4 inline-block"
+                    href={url}
+                    target="_blank"
+                    rel="noreferrer"
+                    key={url}
+                  >
+                    {icon ? (
+                      <Image
+                        className="text-scheme-primary"
+                        src={icon}
+                        width={INTRO_CONTACT_SIZE}
+                        height={INTRO_CONTACT_SIZE}
+                        alt={caption}
+                        title={caption}
+                      />
+                    ) : (
+                      <span className="text-sm">{caption}</span>
+                    )}
+                  </a>
+                );
+              })}
             </div>
           </div>
         </div>

@@ -3,6 +3,9 @@ import NextImage from 'next/image';
 import { buildImageSrc } from '../utils/generics';
 
 export default function Image({ src, title, width, height, dynamicRatio = false, ...props }) {
+  if (typeof src !== 'string' && typeof src !== 'function') {
+    return null;
+  }
   // Handle SVG
   if (typeof src === 'function') {
     const SvgComponent = src;
@@ -14,6 +17,9 @@ export default function Image({ src, title, width, height, dynamicRatio = false,
   }
 
   const newSrc = buildImageSrc(src, width, height, dynamicRatio);
+  if (!newSrc) {
+    return null;
+  }
   const style = dynamicRatio
     ? {
         width: 'auto',
