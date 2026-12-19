@@ -3,7 +3,7 @@ import NextImage from 'next/image';
 import { buildImageSrc } from '../utils/generics';
 
 export default function Image({ src, title, width, height, dynamicRatio = false, ...props }) {
-  if (typeof src !== 'string' && typeof src !== 'function') {
+  if (!src) {
     return null;
   }
   // Handle SVG
