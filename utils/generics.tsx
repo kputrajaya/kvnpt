@@ -16,10 +16,10 @@ export const useDark = () => {
 };
 
 export const buildImageSrc = (src, width, height, dynamicRatio = false) => {
-  if (typeof src !== 'string' || !src) {
+  let newSrc = typeof src === 'string' ? src.trim() : '';
+  if (!newSrc) {
     return '';
   }
-  let newSrc = src;
   if (!newSrc.startsWith(IMAGEKIT_ENDPOINT)) {
     newSrc = IMAGEKIT_ENDPOINT + newSrc;
   }
