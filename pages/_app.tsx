@@ -16,7 +16,9 @@ function MyApp({ Component, pageProps }) {
     <>
       <Head>
         <meta name="description" content={SITE_DESCRIPTION} />
-        <link rel="icon" href="/favicon.ico" sizes="any" />
+        <link rel="icon" href="/favicon-16.png" sizes="16x16" />
+        <link rel="icon" href="/favicon-32.png" sizes="32x32" />
+        <link rel="icon" href="/favicon-96.png" sizes="96x96" />
 
         <meta property="og:image" content={SITE_IMAGE} />
         <meta property="og:description" content={SITE_DESCRIPTION} />
