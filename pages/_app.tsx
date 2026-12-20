@@ -1,6 +1,4 @@
-import { useEffect } from 'react';
 import Head from 'next/head';
-import { useRouter } from 'next/router';
 
 import Image from '../components/image';
 import { SITE_DESCRIPTION, SITE_IMAGE, SITE_TWITTER_USER, SVG_SCHEME_SIZE } from '../utils/constants';

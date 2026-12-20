@@ -29,7 +29,7 @@ export async function getStaticProps() {
   const vercelConfig = require('../vercel.json');
   const links = vercelConfig.redirects.map((rule) => {
     const [short, name] = rule.source.replace(/[/()]/g, '').split('|');
-    return { short, name, url: rule.destination };
+    return { short, name };
   });
 
   return {
