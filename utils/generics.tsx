@@ -1,4 +1,4 @@
-import { useSyncExternalStore } from 'react';
+import { createContext, useContext, useSyncExternalStore } from 'react';
 import useDarkMode from '@fisch0920/use-dark-mode';
 
 import { IMAGEKIT_ENDPOINT } from './constants';
@@ -15,6 +15,12 @@ export const useDark = () => {
   return { ...darkMode, mounted };
 };
 
+// One theme instance lives in _app; descendants read it instead of mounting
+// their own media-query listeners.
+export const DarkModeContext = createContext({ mounted: false, value: false });
+
+export const useDarkValue = () => useContext(DarkModeContext);
+
 export const buildImageSrc = (src, width, height, dynamicRatio = false) => {
   let newSrc = typeof src === 'string' ? src.trim() : '';
   if (!newSrc) {
@@ -23,7 +29,7 @@ export const buildImageSrc = (src, width, height, dynamicRatio = false) => {
   if (!newSrc.startsWith(IMAGEKIT_ENDPOINT)) {
     newSrc = IMAGEKIT_ENDPOINT + newSrc;
   }
-  newSrc += `?tr=w-${width * 1.5},h-${height * 1.5}`;
+  newSrc += `${newSrc.includes('?') ? '&' : '?'}tr=w-${width * 1.5},h-${height * 1.5}`;
   if (dynamicRatio) {
     newSrc += ',c-at_max';
   }

@@ -6,10 +6,10 @@ const SyntaxHighlighter = dynamic(() => import('react-syntax-highlighter').then(
 });
 import { coldarkCold, tomorrow } from 'react-syntax-highlighter/dist/esm/styles/prism';
 
-import { useDark } from '../utils/generics';
+import { useDarkValue } from '../utils/generics';
 
 export default function Markdown({ text }) {
-  const darkMode = useDark();
+  const darkMode = useDarkValue();
 
   return (
     <div className="kvn-markdown">

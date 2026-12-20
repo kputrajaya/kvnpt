@@ -22,7 +22,7 @@ export const getPosts = async (page, perPage) => {
   const resPosts = await _get('', `starts_with=posts&page=${page}&per_page=${perPage}&sort_by=position`);
   const resPostsJson = await resPosts.json();
   return {
-    count: parseInt(resPosts.headers.get('total')),
+    count: Number(resPosts.headers.get('total')) || 0,
     stories: resPostsJson.stories,
   };
 };
